@@ -1,0 +1,66 @@
+@media(max-width:1050px){
+ .container{width:min(100% - 44px,940px)}
+ .hero-layout{gap:28px}.hero-copy h1{font-size:clamp(40px,5vw,58px)}
+ .hero-art{transform:scale(.92)}.path-grid{grid-template-columns:repeat(2,1fr)}
+ .feature-layout,.data-layout,.river-layout{gap:40px}
+ .footer-grid{grid-template-columns:1.3fr 1fr 1fr}
+}
+@media(max-width:800px){
+ .site-header{height:76px}.nav-wrap{height:76px}
+ .mobile-toggle{display:grid;place-items:center}
+ .main-nav{display:none;position:absolute;top:76px;right:0;left:0;padding:14px 5%;background:var(--header-bg);border-bottom:1px solid var(--line);box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:0}
+ .main-nav.open{display:flex}.main-nav a{padding:13px 4px;border-bottom:1px solid var(--line)}
+ .nav-actions .btn{display:none}
+ .hero{padding:75px 0 35px}.hero-layout{grid-template-columns:1fr;text-align:center}
+ .hero-copy{max-width:680px;margin:auto}.hero-lead{margin-inline:auto}
+ .hero-actions,.hero-proof{justify-content:center}.hero-art{min-height:480px;transform:none}
+ .trust-inner{flex-wrap:wrap;justify-content:center;gap:18px 28px}.trust-inner>span{width:100%;text-align:center}
+ .feature-layout,.data-layout,.river-layout,.about-story,.contact-layout,.faq-layout{grid-template-columns:1fr}
+ .feature-copy{order:1}.feature-visual{order:2;max-width:650px;width:100%;margin:auto}
+ .data-image-wrap{max-width:650px;width:100%;margin:auto}
+ .river-photo{min-height:340px}
+ .contact-info{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .contact-info>p,.contact-info>h2,.contact-info>.kicker,.contact-social,.contact-decoration{grid-column:1/-1}
+ .contact-decoration{display:none}
+ .footer-grid{grid-template-columns:repeat(2,1fr)}
+ .page-hero{padding:80px 0}
+}
+@media(max-width:560px){
+ .container{width:calc(100% - 34px)}
+ .brand img{width:39px;height:39px}.brand b{font-size:17px}
+ .hero{padding-top:58px}.hero-copy h1{font-size:36px;line-height:1.55}
+ .hero-lead{font-size:13px}.eyebrow{justify-content:center;flex-wrap:wrap;font-size:9px}
+ .hero-actions{flex-direction:column}.hero-actions .btn{width:100%}
+ .hero-proof{flex-wrap:wrap;gap:12px}.proof-divider{display:none}
+ .hero-art{min-height:410px;transform:scale(.9);margin-inline:-15px}
+ .hero-main-card{width:min(330px,88vw);padding:19px}
+ .float-card{padding:9px 11px}.float-card b{font-size:10px}.float-card small{font-size:9px}
+ .float-math{right:-3px}.float-python{left:-3px;bottom:40px}.float-river{right:-5px;bottom:0}
+ .trust-inner>div{font-size:9px}.section{padding:72px 0}
+ .section-heading{align-items:flex-start;flex-direction:column}.section-heading h2,.feature-copy h2,.data-copy h2,.river-copy h2{font-size:30px}
+ .path-grid,.steps-grid,.catalog-grid{grid-template-columns:1fr}
+ .path-card{min-height:225px}.feature-visual{min-height:300px}.feature-visual>img{height:300px}
+ .data-image-wrap>img{height:280px}.data-badge{right:10px;bottom:10px}
+ .river-photo{min-height:260px}.river-photo img{min-height:260px}
+ .steps-grid{gap:12px}.step{min-height:170px}
+ .cta-box{padding:32px 24px;align-items:flex-start;flex-direction:column}.cta-box h2{font-size:25px}
+ .footer-grid{grid-template-columns:1fr 1fr;gap:28px 15px}.footer-about{grid-column:1/-1}
+ .footer-bottom .container{flex-direction:column;gap:8px;text-align:center}
+ .page-hero h1{font-size:34px}.page-hero p{font-size:13px}
+ .course-toolbar{align-items:stretch;flex-direction:column}.search-box{width:100%}
+ .contact-info{grid-template-columns:1fr}.contact-info>p,.contact-info>h2,.contact-info>.kicker,.contact-social{grid-column:auto}
+ .contact-form-card{padding:25px 18px}.form-row{grid-template-columns:1fr}
+ .faq-layout{gap:24px}.faq-layout h2{font-size:28px}
+ .about-story{gap:35px}.story-image{min-height:290px}.story-image>img{height:290px}
+ .values-grid{grid-template-columns:1fr 1fr}
+ .about-quote h2{font-size:23px}
+}
+@media(max-width:370px){
+ .hero-copy h1{font-size:31px}.hero-art{transform:scale(.82);margin-inline:-30px}
+ .values-grid{grid-template-columns:1fr}.nav-actions{gap:6px}
+}
+
+/* HOME HERO TEXT POSITION FIX */
+.home-hero .hero-content {
+    padding-right: 55px !important;
+}
